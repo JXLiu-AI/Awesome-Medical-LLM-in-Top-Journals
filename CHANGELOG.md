@@ -195,6 +195,15 @@
 - [Nature] [A foundation model for generalizable disease detection from retinal images](https://doi.org/10.1038/s41586-023-06555-x)
 - [Nature Medicine] [A visual-language foundation model for pathology image analysis using medical Twitter](https://doi.org/10.1038/s41591-023-02504-3)
 
+## 2026-11-30（6 篇）
+
+- [Nature] [The anatomy of a personal health agent](https://doi.org/10.1038/s41586-026-11161-8)
+- [Nature Machine Intelligence] [An all-in-one foundation model for multimodal medical image restoration and enhancement](https://doi.org/10.1038/s42256-026-01310-z)
+- [Nature Machine Intelligence] [Towards AI-augmented decision making in psychiatry](https://doi.org/10.1038/s42256-026-01256-2)
+- [Nature Biotechnology] [BioContextAI is a community hub for agentic biomedical systems](https://doi.org/10.1038/s41587-025-02900-9)
+- [Nature Biomedical Engineering] [A brain–computer interface working definition](https://doi.org/10.1038/s41551-025-01414-8)
+- [Nature Biotechnology] [A platform for the biomedical application of large language models](https://doi.org/10.1038/s41587-024-02534-3)
+
 ## 2026-08-31（124 篇）
 
 - [The Lancet Digital Health] [Autonomous agentic artificial intelligence systems in health care: friend or foe?](https://doi.org/10.1016/j.landig.2026.101073)

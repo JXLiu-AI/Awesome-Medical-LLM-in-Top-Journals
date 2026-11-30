@@ -1,6 +1,55 @@
 {
   "papers": [
     {
+      "doi": "10.1038/s41586-026-11161-8",
+      "pmid": "42907512",
+      "title": "The anatomy of a personal health agent",
+      "journal": "Nature",
+      "group": "Nature 正刊与子刊",
+      "date": "2026-10-21",
+      "year": "2026",
+      "first_author": "Heydari AA",
+      "url": "https://doi.org/10.1038/s41586-026-11161-8",
+      "code": "",
+      "abstract": "Large language models are enabling a new generation of health agents, yet their ability to address the diverse needs of individuals in everyday health settings remains underexplored<sup>1,2</sup>. Here we developed a comprehensive personal health agent that reasons over multimodal data from consumer wellness devices and medical records to provide personalized health support. Through analysis of web search and health forum queries, together with user-centred research involving end users and health experts, we identified four key user journeys: general health knowledge, personal data interpretat",
+      "pub_types": [
+        "research-article",
+        "journal article"
+      ],
+      "source": "epmc",
+      "added_batch": "2026-11-30",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": [
+        "ehr"
+      ]
+    },
+    {
+      "doi": "10.1038/s42256-026-01310-z",
+      "pmid": "",
+      "title": "An all-in-one foundation model for multimodal medical image restoration and enhancement",
+      "journal": "Nature Machine Intelligence",
+      "group": "Nature 正刊与子刊",
+      "date": "2026-10-13",
+      "year": "2026",
+      "first_author": "Cao L",
+      "url": "https://doi.org/10.1038/s42256-026-01310-z",
+      "code": "",
+      "abstract": "",
+      "pub_types": [
+        "journal article"
+      ],
+      "source": "crossref",
+      "added_batch": "2026-11-30",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": []
+    },
+    {
       "doi": "10.1016/j.landig.2026.101073",
       "pmid": "42665468",
       "title": "Autonomous agentic artificial intelligence systems in health care: friend or foe?",
@@ -1182,6 +1231,32 @@
       ],
       "source": "crossref",
       "model": ""
+    },
+    {
+      "doi": "10.1038/s42256-026-01256-2",
+      "pmid": "42891208",
+      "title": "Towards AI-augmented decision making in psychiatry",
+      "journal": "Nature Machine Intelligence",
+      "group": "Nature 正刊与子刊",
+      "date": "2026-06-12",
+      "year": "2026",
+      "first_author": "Kim J",
+      "url": "https://doi.org/10.1038/s42256-026-01256-2",
+      "code": "",
+      "abstract": "Psychiatric disorder is inherently heterogeneous and care is uniquely reliant on the interpretation of unstructured, longitudinal narratives that contain potential psychopathological cues. These contribute to the substantial variability in psychiatry, hindering standardized care. Can a psychiatry-specific large language model (LLM) assist clinicians in offering high-quality, consistent psychiatric care?",
+      "pub_types": [
+        "research-article",
+        "journal article"
+      ],
+      "source": "epmc",
+      "added_batch": "2026-11-30",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": [
+        "psych"
+      ]
     },
     {
       "doi": "10.1016/j.landig.2026.101014",
@@ -3528,6 +3603,29 @@
       "model": ""
     },
     {
+      "doi": "10.1038/s41587-025-02900-9",
+      "pmid": "",
+      "title": "BioContextAI is a community hub for agentic biomedical systems",
+      "journal": "Nature Biotechnology",
+      "group": "Nature 正刊与子刊",
+      "date": "2025-11-01",
+      "year": "2025",
+      "first_author": "Kuehl M",
+      "url": "https://doi.org/10.1038/s41587-025-02900-9",
+      "code": "",
+      "abstract": "",
+      "pub_types": [
+        "journal article"
+      ],
+      "source": "crossref",
+      "added_batch": "2026-11-30",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": []
+    },
+    {
       "doi": "10.1136/bmj.r2290",
       "pmid": "41167716",
       "title": "ChatGPT: More than a million users show signs of mental health distress and mania each week, internal data suggest",
@@ -4977,6 +5075,31 @@
       "specialties": []
     },
     {
+      "doi": "10.1038/s41551-025-01414-8",
+      "pmid": "",
+      "title": "A brain–computer interface working definition",
+      "journal": "Nature Biomedical Engineering",
+      "group": "Nature 正刊与子刊",
+      "date": "2025-06-02",
+      "year": "2025",
+      "first_author": "Slutzky M",
+      "url": "https://doi.org/10.1038/s41551-025-01414-8",
+      "code": "",
+      "abstract": "",
+      "pub_types": [
+        "journal article"
+      ],
+      "source": "crossref",
+      "added_batch": "2026-11-30",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": [
+        "bci"
+      ]
+    },
+    {
       "doi": "10.1056/aics2400943",
       "pmid": "",
       "title": "LLM-Mediated Data Extraction from Patient Records after Radical Prostatectomy",
@@ -5857,6 +5980,29 @@
       ],
       "source": "crossref",
       "model": ""
+    },
+    {
+      "doi": "10.1038/s41587-024-02534-3",
+      "pmid": "",
+      "title": "A platform for the biomedical application of large language models",
+      "journal": "Nature Biotechnology",
+      "group": "Nature 正刊与子刊",
+      "date": "2025-01-22",
+      "year": "2025",
+      "first_author": "Lobentanzer S",
+      "url": "https://doi.org/10.1038/s41587-024-02534-3",
+      "code": "",
+      "abstract": "",
+      "pub_types": [
+        "journal article"
+      ],
+      "source": "crossref",
+      "added_batch": "2026-11-30",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": []
     },
     {
       "doi": "10.1038/s42256-024-00963-y",
@@ -9430,9 +9576,13 @@
       "added": 101
     },
     {
+      "batch": "2026-11-30",
+      "added": 7
+    },
+    {
       "batch": "initial",
       "added": 199
     }
   ],
-  "latest_batch": "2026-08-31"
+  "latest_batch": "2026-11-30"
 }
