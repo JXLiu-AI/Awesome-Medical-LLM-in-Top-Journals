@@ -195,6 +195,10 @@
 - [Nature] [A foundation model for generalizable disease detection from retinal images](https://doi.org/10.1038/s41586-023-06555-x)
 - [Nature Medicine] [A visual-language foundation model for pathology image analysis using medical Twitter](https://doi.org/10.1038/s41591-023-02504-3)
 
+## 2026-12-07（1 篇）
+
+- [Nature] [The anatomy of a personal health agent](https://doi.org/10.1038/s41586-026-11161-8)
+
 ## 2026-08-31（124 篇）
 
 - [The Lancet Digital Health] [Autonomous agentic artificial intelligence systems in health care: friend or foe?](https://doi.org/10.1016/j.landig.2026.101073)

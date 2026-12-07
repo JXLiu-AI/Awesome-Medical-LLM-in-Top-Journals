@@ -1,6 +1,32 @@
 {
   "papers": [
     {
+      "doi": "10.1038/s41586-026-11161-8",
+      "pmid": "42907512",
+      "title": "The anatomy of a personal health agent",
+      "journal": "Nature",
+      "group": "Nature 正刊与子刊",
+      "date": "2026-10-21",
+      "year": "2026",
+      "first_author": "Heydari AA",
+      "url": "https://doi.org/10.1038/s41586-026-11161-8",
+      "code": "",
+      "abstract": "Large language models are enabling a new generation of health agents, yet their ability to address the diverse needs of individuals in everyday health settings remains underexplored<sup>1,2</sup>. Here we developed a comprehensive personal health agent that reasons over multimodal data from consumer wellness devices and medical records to provide personalized health support. Through analysis of web search and health forum queries, together with user-centred research involving end users and health experts, we identified four key user journeys: general health knowledge, personal data interpretat",
+      "pub_types": [
+        "research-article",
+        "journal article"
+      ],
+      "source": "epmc",
+      "added_batch": "2026-12-07",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": [
+        "ehr"
+      ]
+    },
+    {
       "doi": "10.1016/j.landig.2026.101073",
       "pmid": "42665468",
       "title": "Autonomous agentic artificial intelligence systems in health care: friend or foe?",
@@ -9430,9 +9456,13 @@
       "added": 101
     },
     {
+      "batch": "2026-12-07",
+      "added": 2
+    },
+    {
       "batch": "initial",
       "added": 199
     }
   ],
-  "latest_batch": "2026-08-31"
+  "latest_batch": "2026-12-07"
 }
