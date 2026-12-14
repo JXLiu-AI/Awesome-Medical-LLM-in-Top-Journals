@@ -1,6 +1,661 @@
 {
   "papers": [
     {
+      "doi": "10.1038/s41591-026-04765-0",
+      "pmid": "43161440",
+      "title": "A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial",
+      "journal": "Nature Medicine",
+      "group": "Nature 正刊与子刊",
+      "date": "2026-12-09",
+      "year": "2026",
+      "first_author": "Chen H",
+      "url": "https://doi.org/10.1038/s41591-026-04765-0",
+      "code": "",
+      "abstract": "Rare diseases affect millions of individuals worldwide, yet timely diagnosis remains a major public health challenge. Although large language models (LLMs) have shown promise for supporting rare-disease diagnosis, current models are constrained by insufficient clinical deployability, limited clinically grounded evidence and scarce training data. Here we present RaDaR (Rare Disease Navigator), an open-source reasoning LLM (32 billion parameters) for rare-disease diagnosis. RaDaR was trained on 49,170 publicly available free-text cases and 104,666 synthetic cases using reasoning distillation and",
+      "pub_types": [
+        "journal article"
+      ],
+      "source": "epmc",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "RaDaR",
+      "specialties": [
+        "genom",
+        "pubh"
+      ]
+    },
+    {
+      "doi": "10.1038/s41551-026-01799-0",
+      "pmid": "43126994",
+      "title": "A versatile foundation model for AI-enabled mammogram interpretation",
+      "journal": "Nature Biomedical Engineering",
+      "group": "Nature 正刊与子刊",
+      "date": "2026-12-02",
+      "year": "2026",
+      "first_author": "Huang F",
+      "url": "https://doi.org/10.1038/s41551-026-01799-0",
+      "code": "",
+      "abstract": "Breast cancer is the most commonly diagnosed cancer and the leading cause of cancer-related mortality among women worldwide. Mammography plays a crucial role in the early detection and diagnosis of breast lesions. Despite advances in foundation models for mammogram analysis, clinical translation is hindered by limitations such as insufficient diversity in training data and restricted model generalizability. To address these issues, we introduce VersaMammo, a versatile foundation model developed using the largest multi-institutional mammogram dataset so far, comprising 679,911 images. The propo",
+      "pub_types": [
+        "journal article"
+      ],
+      "source": "epmc",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "VersaMammo",
+      "specialties": [
+        "onco",
+        "radiol"
+      ]
+    },
+    {
+      "doi": "10.1038/s41551-026-01847-9",
+      "pmid": "43126993",
+      "title": "A foundation model for proactive, personalized and counterfactual-guided intraoperative care",
+      "journal": "Nature Biomedical Engineering",
+      "group": "Nature 正刊与子刊",
+      "date": "2026-12-02",
+      "year": "2026",
+      "first_author": "Ghanem M",
+      "url": "https://doi.org/10.1038/s41551-026-01847-9",
+      "code": "",
+      "abstract": "Modern anaesthesiology draws on a wide range of interventions to support surgical safety, yet maintaining physiologic stability remains a persistent challenge. We developed ORacle, a physiologic foundation model trained on 29 million intraoperative minutes from 168,000+ procedures that integrates continuous physiologic and medication data. The model accurately reconstructed canonical drug-response curves and outperformed alternative benchmark models in physiologic forecasting (Pearson r = 0.70-0.83). ORacle generalized to external validation data from an independent hospital (r = 0.72-0.87). W",
+      "pub_types": [
+        "journal article"
+      ],
+      "source": "epmc",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": [
+        "surg",
+        "drug"
+      ]
+    },
+    {
+      "doi": "10.1038/s41592-026-03358-6",
+      "pmid": "43126976",
+      "title": "A self-supervised foundation model for robust and generalizable representation learning in STED microscopy",
+      "journal": "Nature Methods",
+      "group": "Nature 正刊与子刊",
+      "date": "2026-12-02",
+      "year": "2026",
+      "first_author": "Bilodeau A",
+      "url": "https://doi.org/10.1038/s41592-026-03358-6",
+      "code": "",
+      "abstract": "Foundation models (FM) have dramatically increased the potential and power of deep learning algorithms through general capacities over a variety of tasks; however, their application in specialized fields like biomedical imaging and fluorescence microscopy remains difficult due to distribution shifts, dataset size and annotation scarcity. To overcome these challenges, we introduce STED-FM, a foundation model tailored for super-resolution stimulated emission depletion (STED) microscopy. STED-FM uses a vision transformer architecture trained via masked autoencoding on a new dataset of nearly 1 mi",
+      "pub_types": [
+        "journal article"
+      ],
+      "source": "epmc",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "STED-FM",
+      "specialties": []
+    },
+    {
+      "doi": "10.1038/s41591-026-04795-8",
+      "pmid": "43132960",
+      "title": "Is medicine ready for agentic AI?",
+      "journal": "Nature Medicine",
+      "group": "Nature 正刊与子刊",
+      "date": "2026-12-01",
+      "year": "2026",
+      "first_author": "Adam D.",
+      "url": "https://doi.org/10.1038/s41591-026-04795-8",
+      "code": "",
+      "abstract": "",
+      "pub_types": [
+        "journal article"
+      ],
+      "source": "epmc",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": []
+    },
+    {
+      "doi": "10.1038/s41551-026-01830-4",
+      "pmid": "43120044",
+      "title": "Non-invasive AI biomarker for detecting antidepressant exposure and supporting remote adherence monitoring",
+      "journal": "Nature Biomedical Engineering",
+      "group": "Nature 正刊与子刊",
+      "date": "2026-12-01",
+      "year": "2026",
+      "first_author": "Mirzazadeh A",
+      "url": "https://doi.org/10.1038/s41551-026-01830-4",
+      "code": "",
+      "abstract": "Antidepressant non-adherence is pervasive, driving relapse, hospitalization, suicide risk and billions in avoidable costs. Clinicians need tools that detect non-adherence, yet prior methods are either invasive (serum assays and neuroimaging) or proxy-based and inaccurate (pill counts and pharmacy refills). Here we present a non-invasive biomarker that detects antidepressant exposure from a single night of sleep. A transformer-based model analyses sleep data from a consumer wearable or contactless wireless sensor to infer antidepressant intake, enabling remote, effortless, daily assessment at h",
+      "pub_types": [
+        "journal article"
+      ],
+      "source": "epmc",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": [
+        "neuro",
+        "psych",
+        "drug"
+      ]
+    },
+    {
+      "doi": "10.1038/s41592-026-03332-2",
+      "pmid": "43120025",
+      "title": "Tissue reconstruction with generative AI",
+      "journal": "Nature Methods",
+      "group": "Nature 正刊与子刊",
+      "date": "2026-12-01",
+      "year": "2026",
+      "first_author": "Yu T",
+      "url": "https://doi.org/10.1038/s41592-026-03332-2",
+      "code": "",
+      "abstract": "The spatial arrangement of cells is fundamental to their function, but single-cell RNA sequencing dissociates cells from their native spatial context. Here we present LUNA, a generative AI model that reconstructs tissue architecture from dissociated gene expression profiles by learning spatial priors from spatially resolved transcriptomics datasets. We validate LUNA by reconstructing the MERFISH mouse brain atlas comprising over 1.2 million cells, inferring the spatial locations of dissociated cells in a mouse central nervous system single-cell RNA sequencing atlas, and enriching the Slide-tag",
+      "pub_types": [
+        "journal article"
+      ],
+      "source": "epmc",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "LUNA",
+      "specialties": [
+        "genom"
+      ]
+    },
+    {
+      "doi": "10.1038/s41591-026-04530-3",
+      "pmid": "",
+      "title": "Performance of intracortical microelectrode arrays in people with implanted brain–computer interfaces over a 20-year period",
+      "journal": "Nature Medicine",
+      "group": "Nature 正刊与子刊",
+      "date": "2026-11-26",
+      "year": "2026",
+      "first_author": "Hahn N",
+      "url": "https://doi.org/10.1038/s41591-026-04530-3",
+      "code": "",
+      "abstract": "",
+      "pub_types": [
+        "journal article"
+      ],
+      "source": "crossref",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": [
+        "bci"
+      ]
+    },
+    {
+      "doi": "10.1038/s41562-026-02543-z",
+      "pmid": "43073579",
+      "title": "Linguistic contextualization in the human hippocampus",
+      "journal": "Nature Human Behaviour",
+      "group": "Nature 正刊与子刊",
+      "date": "2026-11-23",
+      "year": "2026",
+      "first_author": "Katlowitz KA",
+      "url": "https://doi.org/10.1038/s41562-026-02543-z",
+      "code": "",
+      "abstract": "Word meanings in language are contextualized by surrounding words. Inspired by the self-attention mechanism in transformer-based large language models (LLMs), we hypothesized that structural composition in the brain arises from combining canonical (non-contextual) word representations with those of nearby words. We analysed single unit activity in the human hippocampus, a region involved in semantic and contextual processing, while n = 10 participants listened to podcasts. We found that hippocampal neurons encoded word position within a clause, using both ordinal and frequency-domain positiona",
+      "pub_types": [
+        "journal article"
+      ],
+      "source": "epmc",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": []
+    },
+    {
+      "doi": "10.1038/s41591-026-04808-6",
+      "pmid": "43039361",
+      "title": "An open agentic AI co-scientist for clinical and biomedical discovery",
+      "journal": "Nature Medicine",
+      "group": "Nature 正刊与子刊",
+      "date": "2026-11-16",
+      "year": "2026",
+      "first_author": "Roberts KF",
+      "url": "https://doi.org/10.1038/s41591-026-04808-6",
+      "code": "",
+      "abstract": "Biomedical research is constrained by the time and domain expertise required to analyze increasingly large and complex datasets. Here we present OpenScientist, an open-source agentic AI co-scientist designed to address this gap by investigating scientist-defined queries and generating verifiable, data-grounded analyses. OpenScientist was evaluated by domain experts across five biomedical case studies, completing analyses in minutes that otherwise would take months of human time and expertise. It accurately quantified Alzheimer's blood biomarker performance, generated a plasma proteomic surviva",
+      "pub_types": [
+        "journal article"
+      ],
+      "source": "epmc",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "OpenScientist",
+      "specialties": [
+        "neuro",
+        "genom"
+      ]
+    },
+    {
+      "doi": "10.1038/s41591-026-04724-9",
+      "pmid": "42995231",
+      "title": "A gait foundation model for prediction of multisystem health phenotypes from 3D skeletal motion",
+      "journal": "Nature Medicine",
+      "group": "Nature 正刊与子刊",
+      "date": "2026-11-06",
+      "year": "2026",
+      "first_author": "Gabet A",
+      "url": "https://doi.org/10.1038/s41591-026-04724-9",
+      "code": "",
+      "abstract": "Gait is increasingly recognized as a vital sign, yet current approaches treat it as a symptom of specific pathologies rather than a systemic biomarker. Here we developed a gait foundation model for three-dimensional skeletal motion, which was recorded via a single-depth camera during 5 motor tasks, from 3,328 deeply phenotyped adults. Our purpose was to capture the full pattern of a person's movement and use it to predict health phenotypes such as grip strength and sleep quality across 18 body systems. Gait is conventionally described by engineered features (for example, calculated measurement",
+      "pub_types": [
+        "journal article"
+      ],
+      "source": "epmc",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": [
+        "ortho",
+        "path"
+      ]
+    },
+    {
+      "doi": "10.1038/s41591-026-04655-5",
+      "pmid": "42957777",
+      "title": "A clinical multimodal vision language foundation model with fine-grain explainability",
+      "journal": "Nature Medicine",
+      "group": "Nature 正刊与子刊",
+      "date": "2026-10-29",
+      "year": "2026",
+      "first_author": "Bai Y",
+      "url": "https://doi.org/10.1038/s41591-026-04655-5",
+      "code": "",
+      "abstract": "Despite their considerable promise, many current medical foundation models remain modality specific and lack transparent reasoning, limiting clinical adoption. To address this gap, we introduce Explainable Vision Language Foundation Model for Medicine (EVLF-FM), a multimodal vision language foundation model that combines broad diagnostic capabilities with fine-grained explainability. The development and testing of EVLF-FM encompassed more than 1.3 million total samples from 18 global datasets across 10 imaging modalities related to six clinical specialties: dermatology, hepatology, ophthalmolo",
+      "pub_types": [
+        "research-article",
+        "journal article"
+      ],
+      "source": "epmc",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": [
+        "derm",
+        "gi"
+      ]
+    },
+    {
+      "doi": "10.1038/s41562-026-02539-9",
+      "pmid": "42934403",
+      "title": "Large language models for computational social science",
+      "journal": "Nature Human Behaviour",
+      "group": "Nature 正刊与子刊",
+      "date": "2026-10-26",
+      "year": "2026",
+      "first_author": "Xu F",
+      "url": "https://doi.org/10.1038/s41562-026-02539-9",
+      "code": "",
+      "abstract": "Large language models (LLMs) are transforming computational social science. This Review examines how LLMs now serve four distinct research roles: subjects that simulate human behaviour, assistants that automate analysis, collaborators that generate hypotheses and evaluators that audit and improve research quality. We analyse recent advances across sociology, political science, psychology, anthropology, economics and related fields, revealing how LLMs accelerate discovery while creating new methodological paradigms. This transformation arrives as society itself becomes saturated with artificial",
+      "pub_types": [
+        "review",
+        "journal article"
+      ],
+      "source": "epmc",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": []
+    },
+    {
+      "doi": "10.1038/d41591-026-00054-y",
+      "pmid": "",
+      "title": "Putting conversational AI to the test in primary care",
+      "journal": "Nature Medicine",
+      "group": "Nature 正刊与子刊",
+      "date": "2026-10-23",
+      "year": "2026",
+      "first_author": "O’Leary K",
+      "url": "https://doi.org/10.1038/d41591-026-00054-y",
+      "code": "",
+      "abstract": "",
+      "pub_types": [
+        "journal article"
+      ],
+      "source": "crossref",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": [
+        "prim"
+      ]
+    },
+    {
+      "doi": "10.1126/science.aeg6779",
+      "pmid": "42752167",
+      "title": "The Virtual Biotech: A multi-agent AI framework for therapeutic discovery and development",
+      "journal": "Science",
+      "group": "Science 正刊与子刊",
+      "date": "2026-10-22",
+      "year": "2026",
+      "first_author": "Zhang HG",
+      "url": "https://doi.org/10.1126/science.aeg6779",
+      "code": "",
+      "abstract": "Drug development requires evidence integration across biological scales and modalities, but relevant tools are fragmented. We introduce the Virtual Biotech, an organization of artificial intelligence (AI) agents modeled on a drug-development company, with agentic divisions spanning target discovery, safety assessment, modality selection, and clinical development. We demonstrate its utility at three drug-development decision points. First, more than 37,000 agents annotated outcomes from 55,984 trials and found that drugs targeting cell type-specific genes were 48% more likely to reach market wi",
+      "pub_types": [
+        "journal article"
+      ],
+      "source": "epmc",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": []
+    },
+    {
+      "doi": "10.1038/s41591-026-04626-w",
+      "pmid": "42839104",
+      "title": "An open vision-language model for diverse medical applications",
+      "journal": "Nature Medicine",
+      "group": "Nature 正刊与子刊",
+      "date": "2026-10-06",
+      "year": "2026",
+      "first_author": "Sellergren A",
+      "url": "https://doi.org/10.1038/s41591-026-04626-w",
+      "code": "",
+      "abstract": "Artificial intelligence has high potential for impact in healthcare applications, but its training and deployment are challenging due to diverse data, a complex spectrum of possible tasks and important privacy needs. High-performing foundation models that enable data-efficient fine-tuning for diverse downstream tasks can meaningfully accelerate development in this domain. We introduce MedGemma, a collection of medical vision-language foundation models based on Gemma 3. MedGemma demonstrates advanced medical understanding and reasoning across images and text and multiple medical imaging domains",
+      "pub_types": [
+        "research-article",
+        "journal article"
+      ],
+      "source": "epmc",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": []
+    },
+    {
+      "doi": "10.1038/s41591-026-04706-x",
+      "pmid": "",
+      "title": "MAGIC: an international network for evaluating generative artificial intelligence in global health",
+      "journal": "Nature Medicine",
+      "group": "Nature 正刊与子刊",
+      "date": "2026-10-06",
+      "year": "2026",
+      "first_author": "Yang R",
+      "url": "https://doi.org/10.1038/s41591-026-04706-x",
+      "code": "",
+      "abstract": "",
+      "pub_types": [
+        "journal article"
+      ],
+      "source": "crossref",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "MAGIC",
+      "specialties": [
+        "pubh"
+      ]
+    },
+    {
+      "doi": "10.1038/s41593-026-02436-4",
+      "pmid": "42816555",
+      "title": "A population code for semantics in human hippocampus",
+      "journal": "Nature Neuroscience",
+      "group": "Nature 正刊与子刊",
+      "date": "2026-09-30",
+      "year": "2026",
+      "first_author": "Franch M",
+      "url": "https://doi.org/10.1038/s41593-026-02436-4",
+      "code": "",
+      "abstract": "Motivated by the successes of large language models (LLMs), we hypothesized that semantic information in the brain may be expressed in distributed patterns of neural activity. We recorded responses of hippocampal neurons while individuals listened to narrative speech. Here, using an encoding model approach, we find robust encoding of semantics, even after controlling for phonemics and grammar. Individual words had complex selectivities that included multiple words in multiple semantic categories. Similar to embedding vectors in LLMs, distance between neural population responses correlated with",
+      "pub_types": [
+        "journal article"
+      ],
+      "source": "epmc",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": []
+    },
+    {
+      "doi": "10.1126/science.aec6129",
+      "pmid": "42752131",
+      "title": "An expert-level generalist AI for abdominal CT diagnosis",
+      "journal": "Science",
+      "group": "Science 正刊与子刊",
+      "date": "2026-09-17",
+      "year": "2026",
+      "first_author": "Zhang Q",
+      "url": "https://doi.org/10.1126/science.aec6129",
+      "code": "",
+      "abstract": "Artificial intelligence (AI) in radiology aspires to deliver expert-level diagnosis across diverse clinical tasks, yet existing supervised strategies remain limited in scope. We developed RADAR, a generalist vision-language model trained on more than 400,000 contrast-enhanced abdominal computed tomography (CT) examinations and 15 million anatomy-wise image-text pairs, learning directly from clinical reports without manual annotation. Throughout internal and external evaluations across multiple centers and varied clinical scenarios, RADAR achieved high diagnostic performance and robust generali",
+      "pub_types": [
+        "journal article"
+      ],
+      "source": "epmc",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": [
+        "radiol"
+      ]
+    },
+    {
+      "doi": "10.1038/s41591-026-04609-x",
+      "pmid": "42744896",
+      "title": "On-premise medical AI agents for reliable clinical decision-making",
+      "journal": "Nature Medicine",
+      "group": "Nature 正刊与子刊",
+      "date": "2026-09-15",
+      "year": "2026",
+      "first_author": "Zhang L",
+      "url": "https://doi.org/10.1038/s41591-026-04609-x",
+      "code": "",
+      "abstract": "Autonomous clinical artificial intelligence (AI) agents powered by large language models (LLMs), meaning systems that can complete a diagnostic workflow without continuous human input, are increasingly capable of supporting complex reasoning and decision-making. Clinical translation, however, remains limited by two unmet requirements: institutionally governed deployment and reliable decision-time uncertainty estimation. Here we developed and evaluated a fully on-premise clinical agent that couples local operational control with a multi-perspective reliability framework to support selective aut",
+      "pub_types": [
+        "research-article",
+        "journal article"
+      ],
+      "source": "epmc",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": []
+    },
+    {
+      "doi": "10.1038/s41593-026-02446-2",
+      "pmid": "",
+      "title": "Simultaneous speech and gesture decoding for multimodal communication in paralysis",
+      "journal": "Nature Neuroscience",
+      "group": "Nature 正刊与子刊",
+      "date": "2026-09-14",
+      "year": "2026",
+      "first_author": "Brosler S",
+      "url": "https://doi.org/10.1038/s41593-026-02446-2",
+      "code": "",
+      "abstract": "Abstract Stroke and neurodegenerative diseases can impair speech and nonverbal gestures, limiting natural communication. Brain–computer interfaces (BCIs) aim to restore these functions by translating neural activity into commands for external devices, although prior work has primarily focused on decoding speech or gestures in isolation. Here we show that neural signals recorded with a single high-density electrocorticography implant can support simultaneous decoding of speech and gestures in people with paralysis. We first show that isolated upper-limb and orofacial movements can be reliably d",
+      "pub_types": [
+        "journal article"
+      ],
+      "source": "crossref",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": [
+        "bci",
+        "neuro"
+      ]
+    },
+    {
+      "doi": "10.1038/s41591-026-04488-2",
+      "pmid": "42733093",
+      "title": "Clinical usability of an explainable AI decision support tool and evaluation of multimodal models in NSCLC",
+      "journal": "Nature Medicine",
+      "group": "Nature 正刊与子刊",
+      "date": "2026-09-13",
+      "year": "2026",
+      "first_author": "Prelaj A",
+      "url": "https://doi.org/10.1038/s41591-026-04488-2",
+      "code": "",
+      "abstract": "Despite a decade in, immunotherapy (IO) treatment selection in non-small cell lung cancer (NSCLC) remains largely guided by subgroup analyses and imperfect programmed death ligand 1 (PD-L1) and clinical scores. To our knowledge, I<sup>3</sup>LUNG ( NCT05537922 ) is currently the largest international, real-world, multimodal, artificial intelligence (AI)-based study, enrolling 2,396 patients. We integrated real-world clinical and blood (CB) data, computed tomography (CT) images, digital pathology (DP), and genomics into machine learning early fusion (MLEF) and deep learning intermediate fusion ",
+      "pub_types": [
+        "research-article",
+        "multicenter study",
+        "journal article",
+        "observational study"
+      ],
+      "source": "epmc",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": [
+        "onco",
+        "radiol",
+        "path"
+      ]
+    },
+    {
+      "doi": "10.1038/s41591-026-04703-0",
+      "pmid": "42742185",
+      "title": "A clinically oriented foundation model for intraoperative pathology",
+      "journal": "Nature Medicine",
+      "group": "Nature 正刊与子刊",
+      "date": "2026-09-10",
+      "year": "2026",
+      "first_author": "Zhao Z",
+      "url": "https://doi.org/10.1038/s41591-026-04703-0",
+      "code": "",
+      "abstract": "Intraoperative pathology is pivotal to precision surgery, yet its clinical impact is constrained by diagnostic complexity and the limited availability of high-quality frozen section data. While computational pathology has made significant strides, the lack of large-scale, prospective validation has impeded its routine adoption in surgical workflows. Here we introduce CRISP, a clinically oriented foundation model developed on over 100,000 frozen sections from ten medical centers, specifically designed to provide clinically oriented robust intraoperative support for pathology (CRISP). CRISP was ",
+      "pub_types": [
+        "research-article",
+        "journal article"
+      ],
+      "source": "epmc",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "CRISP",
+      "specialties": [
+        "surg",
+        "path"
+      ]
+    },
+    {
+      "doi": "10.1038/s41593-026-02447-1",
+      "pmid": "",
+      "title": "Ethical considerations for implantable human brain–computer interfaces",
+      "journal": "Nature Neuroscience",
+      "group": "Nature 正刊与子刊",
+      "date": "2026-09-07",
+      "year": "2026",
+      "first_author": "Miller K",
+      "url": "https://doi.org/10.1038/s41593-026-02447-1",
+      "code": "",
+      "abstract": "",
+      "pub_types": [
+        "journal article"
+      ],
+      "source": "crossref",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": [
+        "bci"
+      ]
+    },
+    {
+      "doi": "10.1038/s41591-026-04694-y",
+      "pmid": "42742183",
+      "title": "Prediction of maternal and infant outcomes from longitudinal electronic health records with a mother-child AI agent",
+      "journal": "Nature Medicine",
+      "group": "Nature 正刊与子刊",
+      "date": "2026-09-04",
+      "year": "2026",
+      "first_author": "Liu S",
+      "url": "https://doi.org/10.1038/s41591-026-04694-y",
+      "code": "",
+      "abstract": "Current predictive models for pregnancy and infant outcomes often focus on limited endpoints and rely on costly tests or imaging. Here we developed the Mother-Child Artificial Intelligence Agent (MoChiAgent)-a large-language-model-based clinical assistant that orchestrates several tools to integrate sequential electronic health record (EHR) data, including routine laboratory tests, for forecasting maternal and infant diseases. MoChiAgent's core predictive engine, MoChiFormer, was developed and evaluated internally using 4,401,599 longitudinal clinical visits and validated externally using inde",
+      "pub_types": [
+        "research-article",
+        "journal article"
+      ],
+      "source": "epmc",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": [
+        "peds",
+        "ehr",
+        "obgyn"
+      ]
+    },
+    {
+      "doi": "10.1038/s41592-026-03182-y",
+      "pmid": "",
+      "title": "Benchmarking biomedical foundation models",
+      "journal": "Nature Methods",
+      "group": "Nature 正刊与子刊",
+      "date": "2026-09-01",
+      "year": "2026",
+      "first_author": "Saez-Rodriguez J",
+      "url": "https://doi.org/10.1038/s41592-026-03182-y",
+      "code": "",
+      "abstract": "",
+      "pub_types": [
+        "journal article"
+      ],
+      "source": "crossref",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": []
+    },
+    {
       "doi": "10.1016/j.landig.2026.101073",
       "pmid": "42665468",
       "title": "Autonomous agentic artificial intelligence systems in health care: friend or foe?",
@@ -2648,6 +3303,29 @@
       ]
     },
     {
+      "doi": "10.1038/s41591-026-04215-x",
+      "pmid": "",
+      "title": "Physicians as context engineers in the era of generative AI",
+      "journal": "Nature Medicine",
+      "group": "Nature 正刊与子刊",
+      "date": "2026-02-04",
+      "year": "2026",
+      "first_author": "Nenadic I",
+      "url": "https://doi.org/10.1038/s41591-026-04215-x",
+      "code": "",
+      "abstract": "",
+      "pub_types": [
+        "journal article"
+      ],
+      "source": "crossref",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": []
+    },
+    {
       "doi": "10.1038/s41591-025-04184-7",
       "pmid": "41634392",
       "title": "Scaling medical AI across clinical contexts",
@@ -3528,6 +4206,29 @@
       "model": ""
     },
     {
+      "doi": "10.1038/s41587-025-02900-9",
+      "pmid": "",
+      "title": "BioContextAI is a community hub for agentic biomedical systems",
+      "journal": "Nature Biotechnology",
+      "group": "Nature 正刊与子刊",
+      "date": "2025-11-01",
+      "year": "2025",
+      "first_author": "Kuehl M",
+      "url": "https://doi.org/10.1038/s41587-025-02900-9",
+      "code": "",
+      "abstract": "",
+      "pub_types": [
+        "journal article"
+      ],
+      "source": "crossref",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": []
+    },
+    {
       "doi": "10.1136/bmj.r2290",
       "pmid": "41167716",
       "title": "ChatGPT: More than a million users show signs of mental health distress and mania each week, internal data suggest",
@@ -3903,6 +4604,31 @@
       "model": ""
     },
     {
+      "doi": "10.1126/science.aeb0393",
+      "pmid": "",
+      "title": "An ELSI for AI: Learning from genetics to govern algorithms",
+      "journal": "Science",
+      "group": "Science 正刊与子刊",
+      "date": "2025-09-11",
+      "year": "2025",
+      "first_author": "Nelson A",
+      "url": "https://doi.org/10.1126/science.aeb0393",
+      "code": "",
+      "abstract": "In the United States, the summer of 2025 will be remembered as artificial intelligence’s (AI’s) cruel summer—a season when the unheeded risks and dangers of AI became undeniably clear. Recent months have made visible the stakes of the unchecked use of AI: The parents of 16-year-old Adam Raine filed the first known wrongful death lawsuit against OpenAI, claiming ChatGPT contributed to their son's suicide by advising him on methods and offering to write his suicide note. A psychiatrist's investigation revealed that AI therapy chatbots encouraged troubled teens to “get rid of” parents and made se",
+      "pub_types": [
+        "journal article"
+      ],
+      "source": "crossref",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": [
+        "psych"
+      ]
+    },
+    {
       "doi": "10.1038/s41562-025-02297-0",
       "pmid": "40931087",
       "title": "Active use of latent tree-structured sentence representation in humans and large language models",
@@ -3920,6 +4646,29 @@
       ],
       "source": "epmc",
       "added_batch": "2026-08-31",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": []
+    },
+    {
+      "doi": "10.1038/s41591-025-03859-5",
+      "pmid": "",
+      "title": "Building the world’s first truly global medical foundation model",
+      "journal": "Nature Medicine",
+      "group": "Nature 正刊与子刊",
+      "date": "2025-09-08",
+      "year": "2025",
+      "first_author": "Tham Y",
+      "url": "https://doi.org/10.1038/s41591-025-03859-5",
+      "code": "",
+      "abstract": "",
+      "pub_types": [
+        "journal article"
+      ],
+      "source": "crossref",
+      "added_batch": "2026-12-14",
       "tags": [],
       "highlight": false,
       "status": "new",
@@ -3948,6 +4697,29 @@
       "specialties": [],
       "source": "epmc",
       "model": ""
+    },
+    {
+      "doi": "10.1056/nejmc2510443",
+      "pmid": "",
+      "title": "Generative AI in Medicine",
+      "journal": "NEJM",
+      "group": "顶级医学期刊",
+      "date": "2025-09-04",
+      "year": "2025",
+      "first_author": "",
+      "url": "https://doi.org/10.1056/nejmc2510443",
+      "code": "",
+      "abstract": "",
+      "pub_types": [
+        "journal article"
+      ],
+      "source": "crossref",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": []
     },
     {
       "doi": "10.1038/s41551-025-01488-4",
@@ -4512,6 +5284,29 @@
       "model": ""
     },
     {
+      "doi": "10.1038/s41591-025-03815-3",
+      "pmid": "",
+      "title": "Trials for LLM-supported clinical decisions in African primary healthcare",
+      "journal": "Nature Medicine",
+      "group": "Nature 正刊与子刊",
+      "date": "2025-07-03",
+      "year": "2025",
+      "first_author": "Mateen B",
+      "url": "https://doi.org/10.1038/s41591-025-03815-3",
+      "code": "",
+      "abstract": "",
+      "pub_types": [
+        "journal article"
+      ],
+      "source": "crossref",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": []
+    },
+    {
       "doi": "10.1038/s41586-025-09215-4",
       "pmid": "40604288",
       "title": "A foundation model to predict and capture human cognition",
@@ -4664,6 +5459,29 @@
       "specialties": [],
       "source": "crossref",
       "model": ""
+    },
+    {
+      "doi": "10.1038/s41591-025-03787-4",
+      "pmid": "",
+      "title": "International partnership for governing generative artificial intelligence models in medicine",
+      "journal": "Nature Medicine",
+      "group": "Nature 正刊与子刊",
+      "date": "2025-06-30",
+      "year": "2025",
+      "first_author": "Ong J",
+      "url": "https://doi.org/10.1038/s41591-025-03787-4",
+      "code": "",
+      "abstract": "",
+      "pub_types": [
+        "journal article"
+      ],
+      "source": "crossref",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": []
     },
     {
       "doi": "10.1056/aioa2401033",
@@ -4977,6 +5795,31 @@
       "specialties": []
     },
     {
+      "doi": "10.1038/s41551-025-01414-8",
+      "pmid": "",
+      "title": "A brain–computer interface working definition",
+      "journal": "Nature Biomedical Engineering",
+      "group": "Nature 正刊与子刊",
+      "date": "2025-06-02",
+      "year": "2025",
+      "first_author": "Slutzky M",
+      "url": "https://doi.org/10.1038/s41551-025-01414-8",
+      "code": "",
+      "abstract": "",
+      "pub_types": [
+        "journal article"
+      ],
+      "source": "crossref",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": [
+        "bci"
+      ]
+    },
+    {
       "doi": "10.1056/aics2400943",
       "pmid": "",
       "title": "LLM-Mediated Data Extraction from Patient Records after Radical Prostatectomy",
@@ -4998,6 +5841,29 @@
       "specialties": [],
       "source": "crossref",
       "model": ""
+    },
+    {
+      "doi": "10.1038/s41562-025-02173-x",
+      "pmid": "",
+      "title": "ChatGPT decreases idea diversity in brainstorming",
+      "journal": "Nature Human Behaviour",
+      "group": "Nature 正刊与子刊",
+      "date": "2025-05-14",
+      "year": "2025",
+      "first_author": "Meincke L",
+      "url": "https://doi.org/10.1038/s41562-025-02173-x",
+      "code": "",
+      "abstract": "",
+      "pub_types": [
+        "journal article"
+      ],
+      "source": "crossref",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": []
     },
     {
       "doi": "10.1038/s44222-025-00313-6",
@@ -5417,6 +6283,31 @@
       "model": "",
       "specialties": [
         "radiol"
+      ]
+    },
+    {
+      "doi": "10.1038/s41591-025-03641-7",
+      "pmid": "",
+      "title": "Can AI-powered brain–computer interfaces boost human intelligence?",
+      "journal": "Nature Medicine",
+      "group": "Nature 正刊与子刊",
+      "date": "2025-04-01",
+      "year": "2025",
+      "first_author": "Webster P",
+      "url": "https://doi.org/10.1038/s41591-025-03641-7",
+      "code": "",
+      "abstract": "",
+      "pub_types": [
+        "journal article"
+      ],
+      "source": "crossref",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": [
+        "bci"
       ]
     },
     {
@@ -5857,6 +6748,54 @@
       ],
       "source": "crossref",
       "model": ""
+    },
+    {
+      "doi": "10.1038/s41587-024-02534-3",
+      "pmid": "",
+      "title": "A platform for the biomedical application of large language models",
+      "journal": "Nature Biotechnology",
+      "group": "Nature 正刊与子刊",
+      "date": "2025-01-22",
+      "year": "2025",
+      "first_author": "Lobentanzer S",
+      "url": "https://doi.org/10.1038/s41587-024-02534-3",
+      "code": "",
+      "abstract": "",
+      "pub_types": [
+        "journal article"
+      ],
+      "source": "crossref",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": []
+    },
+    {
+      "doi": "10.1126/science.adu7929",
+      "pmid": "",
+      "title": "Navigating the complexity of touch",
+      "journal": "Science",
+      "group": "Science 正刊与子刊",
+      "date": "2025-01-17",
+      "year": "2025",
+      "first_author": "Marasco P",
+      "url": "https://doi.org/10.1126/science.adu7929",
+      "code": "",
+      "abstract": "Precise cortical microstimulation improves tactile experience in brain–machine interfaces",
+      "pub_types": [
+        "journal article"
+      ],
+      "source": "crossref",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": [
+        "bci"
+      ]
     },
     {
       "doi": "10.1038/s42256-024-00963-y",
@@ -7244,6 +8183,31 @@
       "specialties": []
     },
     {
+      "doi": "10.1126/science.adt0007",
+      "pmid": "",
+      "title": "ChatGPT to the rescue?",
+      "journal": "Science",
+      "group": "Science 正刊与子刊",
+      "date": "2024-09-13",
+      "year": "2024",
+      "first_author": "Thorp H",
+      "url": "https://doi.org/10.1126/science.adt0007",
+      "code": "",
+      "abstract": "For years, but especially since the pandemic, this page and many others in Science and elsewhere have been filled with lamentations about the spread of scientific misinformation—and hand wringing on how to prevent it. High-speed sharing and the relentless activity of social media influencers have made this difficult problem even worse. Dangerous skepticism about the COVID-19 vaccine, for example, continues to stoke wider hesitancy to other vaccines, a disastrous consequence for public health. Solutions to blunt scientific misinformation have been elusive. Now a new study, reported in this issu",
+      "pub_types": [
+        "journal article"
+      ],
+      "source": "crossref",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": [
+        "pubh"
+      ]
+    },
+    {
       "doi": "10.1038/s42256-024-00889-5",
       "pmid": "39309216",
       "title": "Accelerating histopathology workflows with generative AI-based virtually multiplexed tumour profiling",
@@ -7353,6 +8317,29 @@
       "model": ""
     },
     {
+      "doi": "10.1038/s41591-024-03199-w",
+      "pmid": "",
+      "title": "Large language models could make natural language again the universal interface of healthcare",
+      "journal": "Nature Medicine",
+      "group": "Nature 正刊与子刊",
+      "date": "2024-08-23",
+      "year": "2024",
+      "first_author": "Kather J",
+      "url": "https://doi.org/10.1038/s41591-024-03199-w",
+      "code": "",
+      "abstract": "",
+      "pub_types": [
+        "journal article"
+      ],
+      "source": "crossref",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": []
+    },
+    {
       "doi": "10.1056/nejmoa2314132",
       "pmid": "39141853",
       "title": "An Accurate and Rapidly Calibrating Speech Neuroprosthesis",
@@ -7402,6 +8389,31 @@
       ],
       "source": "crossref",
       "added_batch": "2026-08-31",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": [
+        "bci"
+      ]
+    },
+    {
+      "doi": "10.1056/nejme2407363",
+      "pmid": "",
+      "title": "Brain–Computer Interfaces for Restoring Communication",
+      "journal": "NEJM",
+      "group": "顶级医学期刊",
+      "date": "2024-08-15",
+      "year": "2024",
+      "first_author": "Chang E",
+      "url": "https://doi.org/10.1056/nejme2407363",
+      "code": "",
+      "abstract": "",
+      "pub_types": [
+        "journal article"
+      ],
+      "source": "crossref",
+      "added_batch": "2026-12-14",
       "tags": [],
       "highlight": false,
       "status": "new",
@@ -7511,6 +8523,29 @@
       ],
       "source": "epmc",
       "model": ""
+    },
+    {
+      "doi": "10.1038/s41591-024-03181-6",
+      "pmid": "",
+      "title": "Evaluating the clinical benefits of LLMs",
+      "journal": "Nature Medicine",
+      "group": "Nature 正刊与子刊",
+      "date": "2024-07-26",
+      "year": "2024",
+      "first_author": "Bedi S",
+      "url": "https://doi.org/10.1038/s41591-024-03181-6",
+      "code": "",
+      "abstract": "",
+      "pub_types": [
+        "journal article"
+      ],
+      "source": "crossref",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": []
     },
     {
       "doi": "10.1038/s41591-024-03180-7",
@@ -8026,6 +9061,31 @@
       ]
     },
     {
+      "doi": "10.1038/d41591-024-00031-3",
+      "pmid": "",
+      "title": "The future of brain–computer interfaces in medicine",
+      "journal": "Nature Medicine",
+      "group": "Nature 正刊与子刊",
+      "date": "2024-05-07",
+      "year": "2024",
+      "first_author": "Webster P",
+      "url": "https://doi.org/10.1038/d41591-024-00031-3",
+      "code": "",
+      "abstract": "",
+      "pub_types": [
+        "journal article"
+      ],
+      "source": "crossref",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": [
+        "bci"
+      ]
+    },
+    {
       "doi": "10.1038/s41591-024-02959-y",
       "pmid": "38689062",
       "title": "Vision-language foundation model for echocardiogram interpretation",
@@ -8309,6 +9369,31 @@
       "status": "new",
       "model": "",
       "specialties": []
+    },
+    {
+      "doi": "10.1038/s41591-024-02888-w",
+      "pmid": "",
+      "title": "Large language models for reducing clinicians’ documentation burden",
+      "journal": "Nature Medicine",
+      "group": "Nature 正刊与子刊",
+      "date": "2024-04-01",
+      "year": "2024",
+      "first_author": "Roberts K",
+      "url": "https://doi.org/10.1038/s41591-024-02888-w",
+      "code": "",
+      "abstract": "",
+      "pub_types": [
+        "journal article"
+      ],
+      "source": "crossref",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": [
+        "ehr"
+      ]
     },
     {
       "doi": "10.1136/bmj-2023-078538",
@@ -8985,6 +10070,54 @@
       ]
     },
     {
+      "doi": "10.1126/science.adl1517",
+      "pmid": "",
+      "title": "Humans are biocultural, science should be too",
+      "journal": "Science",
+      "group": "Science 正刊与子刊",
+      "date": "2023-11-17",
+      "year": "2023",
+      "first_author": "Fuentes A",
+      "url": "https://doi.org/10.1126/science.adl1517",
+      "code": "",
+      "abstract": "COVID-19 is restructuring societies. Loneliness is a global health threat. Large language models are outputting biased health care information, and human–artificial intelligence (AI) interfaces are reshaping how we live. For most humans, technology, biology, and society are hopelessly entangled. Are the sciences prepared to tackle the contemporary human experience?",
+      "pub_types": [
+        "journal article"
+      ],
+      "source": "crossref",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": [
+        "pubh"
+      ]
+    },
+    {
+      "doi": "10.1038/s41591-023-02656-2",
+      "pmid": "",
+      "title": "Reporting standards for the use of large language model-linked chatbots for health advice",
+      "journal": "Nature Medicine",
+      "group": "Nature 正刊与子刊",
+      "date": "2023-11-13",
+      "year": "2023",
+      "first_author": "Huo B",
+      "url": "https://doi.org/10.1038/s41591-023-02656-2",
+      "code": "",
+      "abstract": "",
+      "pub_types": [
+        "journal article"
+      ],
+      "source": "crossref",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": []
+    },
+    {
       "doi": "10.1126/science.adh5206",
       "pmid": "37917713",
       "title": "Volitional activation of remote place representations with a hippocampal brain–machine interface",
@@ -9240,6 +10373,29 @@
       "model": "RETFound"
     },
     {
+      "doi": "10.1038/s41591-023-02535-w",
+      "pmid": "",
+      "title": "Medical AI chatbots: are they safe to talk to patients?",
+      "journal": "Nature Medicine",
+      "group": "Nature 正刊与子刊",
+      "date": "2023-09-08",
+      "year": "2023",
+      "first_author": "Webster P",
+      "url": "https://doi.org/10.1038/s41591-023-02535-w",
+      "code": "",
+      "abstract": "",
+      "pub_types": [
+        "journal article"
+      ],
+      "source": "crossref",
+      "added_batch": "2026-12-14",
+      "tags": [],
+      "highlight": false,
+      "status": "new",
+      "model": "",
+      "specialties": []
+    },
+    {
       "doi": "10.1001/jama.2023.14311",
       "pmid": "37548971",
       "title": "Large Language Models Answer Medical Questions Accurately, but Can’t Match Clinicians’ Knowledge",
@@ -9430,9 +10586,13 @@
       "added": 101
     },
     {
+      "batch": "2026-12-14",
+      "added": 53
+    },
+    {
       "batch": "initial",
       "added": 199
     }
   ],
-  "latest_batch": "2026-08-31"
+  "latest_batch": "2026-12-14"
 }
